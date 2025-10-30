@@ -1,0 +1,5 @@
+{
+  "name": "MPPT Controler VN",
+  "description": "Bảng điều khiển để giám sát đầu ra của bộ điều khiển sạc MPPT năng lượng mặt trời kết nối với ESP32. Hiển thị các chỉ số thời gian thực và dữ liệu sản lượng điện lịch sử.",
+  "requestFramePermissions": []
+}
